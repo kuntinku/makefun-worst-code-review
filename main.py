@@ -16,6 +16,8 @@ ENTRY = (
 
 # The competition gates entry.txt at 1-280 characters; keep it tighter
 # at 1-140 characters (line + newline), as in the earlier one-liners.
+# Enforced here so an over-long line fails loudly at build time,
+# not silently on the server.
 MAX_CHARS = 140
 
 
